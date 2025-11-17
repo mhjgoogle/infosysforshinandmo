@@ -1,0 +1,2 @@
+# infosysforshinandmo
+A information map
